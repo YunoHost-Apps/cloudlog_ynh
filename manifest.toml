@@ -7,7 +7,7 @@ name = "CloudLog"
 description.en = "Amateur radio logging application"
 description.fr = "Application de journalisation pour radioamateurs"
 
-version = "2.9.0~ynh1"
+version = "3.0.0~ynh1"
 
 maintainers = []
 
@@ -42,8 +42,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/magicbug/Cloudlog/archive/refs/tags/2.9.0.tar.gz"
-    sha256 = "bb94337ec9d2dfb24f5f05fa0165a96c7eda767998dbdb795369281c27c02da1"
+    url = "https://github.com/magicbug/Cloudlog/archive/refs/tags/3.0.0.tar.gz"
+    sha256 = "6393c28cd8507bee7fc52a0346c064d3493c910f5cd1317177848288feb66f64"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
